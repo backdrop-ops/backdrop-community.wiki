@@ -1,0 +1,5 @@
+- [ ] Set up Facedbook page
+- [ ] Create discussion nodes for schedule
+- [ ] Open Registration
+- [ ] Create a social media graphic
+- [ ] 
